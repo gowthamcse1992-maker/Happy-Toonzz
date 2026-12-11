@@ -25,7 +25,7 @@ The Worker serves the built React app and `/api/*` from one origin. Wrangler run
 2. Authenticate with Cloudflare using `npx wrangler login`.
 3. Create the production resources:
    ```sh
-   npx wrangler d1 create happy-toonzz
+   npx wrangler d1 create happy_toonzz_store
    npx wrangler r2 bucket create happy-toonzz-product-files
    ```
 4. Copy the D1 database ID returned by Wrangler into `database_id` in `wrangler.jsonc`. Keep the database and bucket names aligned with the configuration.

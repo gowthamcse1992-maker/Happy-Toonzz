@@ -14,8 +14,8 @@
     "start": "node server/index.js",
     "cf:dev": "wrangler dev",
     "cf:deploy": "wrangler deploy",
-    "cf:d1:migrate:local": "wrangler d1 migrations apply happy-toonzz --local",
-    "cf:d1:migrate:remote": "wrangler d1 migrations apply happy-toonzz --remote"
+    "cf:d1:migrate:local": "wrangler d1 migrations apply happy_toonzz_store --local",
+    "cf:d1:migrate:remote": "wrangler d1 migrations apply happy_toonzz_store --remote"
   },
   "dependencies": {
     "dotenv": "^16.6.1",
