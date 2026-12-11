@@ -12,8 +12,8 @@
     "build": "vite build",
     "test": "node --test",
     "start": "node server/index.js",
-    "cf:dev": "npm run build && wrangler dev",
-    "cf:deploy": "npm run build && wrangler deploy",
+    "cf:dev": "wrangler dev",
+    "cf:deploy": "wrangler deploy",
     "cf:d1:migrate:local": "wrangler d1 migrations apply happy-toonzz --local",
     "cf:d1:migrate:remote": "wrangler d1 migrations apply happy-toonzz --remote"
   },

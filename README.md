@@ -19,7 +19,7 @@ Admins can upload one PDF, DOC, DOCX, or ZIP file per product (up to 100 MB). Fi
 
 ## Deploy to Cloudflare Workers
 
-The Worker serves the built React app and `/api/*` from one origin. D1 stores products, orders, admin sessions, and login limits; R2 stores private product downloads. The Express/SQLite setup above remains available for local development.
+The Worker serves the built React app and `/api/*` from one origin. Wrangler runs `npm run build` automatically before deploy and local dev, so the static assets exist when Wrangler reads `dist`. D1 stores products, orders, admin sessions, and login limits; R2 stores private product downloads. The Express/SQLite setup above remains available for local development.
 
 1. Install dependencies with `npm ci`.
 2. Authenticate with Cloudflare using `npx wrangler login`.
