@@ -2,6 +2,8 @@ node_modules
 dist
 .env
 .env.local
+.dev.vars
+.wrangler/
 npm-debug.log*
 data/*.sqlite
 data/*.sqlite-shm

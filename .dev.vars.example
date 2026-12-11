@@ -1,0 +1,5 @@
+ADMIN_USERNAME=admin
+ADMIN_PASSWORD=replace_with_a_unique_password_at_least_12_characters
+ADMIN_SESSION_SECRET=replace_with_a_long_random_secret
+RAZORPAY_KEY_ID=rzp_test_your_key_id
+RAZORPAY_KEY_SECRET=your_razorpay_test_key_secret
