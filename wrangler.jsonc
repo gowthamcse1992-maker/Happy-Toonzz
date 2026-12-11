@@ -15,7 +15,7 @@
     {
       "binding": "DB",
       "database_name": "happy-toonzz",
-      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+      "database_id": "3b1f3165-a7ce-42a2-9e0f-1718072a7fab",
       "migrations_dir": "migrations"
     }
   ],
